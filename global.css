@@ -1,0 +1,33 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+@layer base {
+  :root {
+    --color-primary: #1B5299;
+    --color-secondary: #106132;
+    --color-accent: #FACA15;
+    --color-background: #F8F9FA;
+    --color-card: #FFFFFF;
+    --color-text: #1A1A1A;
+    --color-border: #E5E7EB;
+    --warehouse-purple: #8A84FF;
+    --warehouse-purple-dark: #7D79DC;
+    --warehouse-red: #F0948A;
+    --warehouse-red-dark: #E36C61;
+    --warehouse-green: #0F7635;
+    --warehouse-tab-bg: #1E1E1E;
+  }
+}
+
+@layer components {
+  .btn {
+    @apply bg-blue-500 px-4 py-2 rounded text-center;
+  }
+
+  .btn-container {
+    @apply ;
+  }
+
+}
